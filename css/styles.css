@@ -1,0 +1,129 @@
+:root {
+  --color-fondo: #ffffff;
+  --color-texto: #222222;
+  --color-primario: #1565c0;
+  --color-secundario: #e3f2fd;
+  --color-error: #c62828;
+}
+
+body.oscuro {
+  --color-fondo: #121212;
+  --color-texto: #eeeeee;
+  --color-primario: #90caf9;
+  --color-secundario: #1e2a38;
+  --color-error: #ef9a9a;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  line-height: 1.6;
+  transition: background 0.3s, color 0.3s;
+}
+
+header {
+  background: var(--color-secundario);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  margin: 0.5rem 0 0;
+}
+
+nav a {
+  color: var(--color-primario);
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+nav a.activo,
+nav a:hover,
+nav a:focus-visible {
+  background: var(--color-primario);
+  color: var(--color-fondo);
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}
+
+section {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-secundario);
+}
+
+img { max-width: 100%; height: auto; border-radius: 8px; }
+video, iframe { max-width: 100%; }
+
+article {
+  background: var(--color-secundario);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+#btn-tema {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border: none;
+  border-radius: 4px;
+  background: var(--color-primario);
+  color: var(--color-fondo);
+  cursor: pointer;
+}
+
+#form-contacto {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 420px;
+}
+
+#form-contacto input,
+#form-contacto textarea {
+  padding: 0.5rem;
+  border: 1px solid var(--color-primario);
+  border-radius: 4px;
+  background: var(--color-fondo);
+  color: var(--color-texto);
+  font: inherit;
+}
+
+#form-contacto button {
+  padding: 0.5rem;
+  background: var(--color-primario);
+  color: var(--color-fondo);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.campo-invalido { border-color: var(--color-error) !important; }
+
+#mensaje-form { margin: 0; min-height: 1.5em; }
+#mensaje-form.error { color: var(--color-error); }
+#mensaje-form.exito { color: var(--color-primario); }
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  opacity: 0.7;
+}
+
+@media (max-width: 600px) {
+  header, main { padding-left: 1rem; padding-right: 1rem; }
+}
