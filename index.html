@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página personal de [Tu nombre]</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>[Tu nombre]</h1>
+    <p>Estudiante de [tu carrera] y desarrollador(a) en formación</p>
+    <button id="btn-tema" type="button">Cambiar tema</button>
+    <nav>
+      <ul>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <img src="https://placehold.co/300x200?text=Foto" alt="Foto de perfil de [Tu nombre]" width="300">
+      <p>Soy estudiante de [tu carrera] en [tu universidad]. Me interesa [tu interés principal] y el desarrollo de herramientas que resuelvan problemas reales.</p>
+    </section>
+
+    <section id="habilidades">
+      <h2>Habilidades</h2>
+      <h3>Lenguajes de programación</h3>
+      <ul>
+        <li>Python</li>
+        <li>C#</li>
+        <li>JavaScript</li>
+      </ul>
+      <h3>Herramientas</h3>
+      <ol>
+        <li>Git y GitHub</li>
+        <li>Visual Studio Code</li>
+        <li>[Otra herramienta]</li>
+      </ol>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <article>
+        <h3>Sistema de Gestión de Bibliotecas</h3>
+        <p>Aplicación de consola en C# con búsqueda por título y límite de préstamos.</p>
+        <a href="https://github.com/[tu-usuario]/[tu-repositorio]" target="_blank" rel="noopener">Ver código en GitHub</a>
+      </article>
+      <article>
+        <h3>Video de demostración</h3>
+        <video width="480" controls>
+          <source src="video/demo.mp4" type="video/mp4">
+          Tu navegador no admite el elemento de video.
+        </video>
+      </article>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form id="form-contacto" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre">
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" name="correo">
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+        <button type="submit">Enviar</button>
+        <p id="mensaje-form" role="status"></p>
+      </form>
+      <ul>
+        <li><a href="mailto:[tu-correo]@ejemplo.com">Correo electrónico</a></li>
+        <li><a href="https://github.com/[tu-usuario]" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </section>
+
+    <section id="mapa">
+      <h2>Ubicación</h2>
+      <iframe
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-75.40,9.20,-75.30,9.28&layer=mapnik"
+        width="400" height="250" loading="lazy" title="Mapa de Sincelejo">
+      </iframe>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 [Tu nombre]. Página creada como parte del curso de [nombre del curso].</p>
+  </footer>
+
+</body>
+</html>
